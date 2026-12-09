@@ -81,7 +81,7 @@ Predicted NBA game outcomes from past box scores using rolling team stats, featu
 ## Education {#education}
 
 ::: {.edu}
-[![](images/ucla.png){.edu-logo fig-alt="UCLA logo"}](https://www.ucla.edu)
+[![](images/ucla.png){.edu-logo fig-alt="UCLA logo"}](https://www.ucla.edu){target="_blank"}
 
 ::: {.edu-text}
 **University of California, Los Angeles** | Expected June 2027
@@ -97,7 +97,7 @@ Predicted NBA game outcomes from past box scores using rolling team stats, featu
 :::: {.exp-grid}
 
 ::: {.exp-card}
-[![](images/zuru.png){.exp-logo .logo-zuru fig-alt="ZURU logo"}](https://zurutoys.com/en-US)
+[![](images/zuru.png){.exp-logo .logo-zuru fig-alt="ZURU logo"}](https://zurutoys.com/en-US){target="_blank"}
 
 **ZURU**
 
@@ -110,7 +110,7 @@ Sept. 2026 – Present
 :::
 
 ::: {.exp-card}
-[![](images/neuralx.png){.exp-logo fig-alt="NeuralX logo"}](https://www.neuralx.ai/)
+[![](images/neuralx.png){.exp-logo fig-alt="NeuralX logo"}](https://www.neuralx.ai/){target="_blank"}
 
 **NeuralX**
 
@@ -123,7 +123,7 @@ May 2026 – Present
 :::
 
 ::: {.exp-card}
-[![](images/dough.png){.exp-logo fig-alt="Dough.ai logo"}](https://app.makedough.ai/sign-in)
+[![](images/dough.png){.exp-logo fig-alt="Dough.ai logo"}](https://app.makedough.ai/sign-in){target="_blank"}
 
 **Dough.ai**
 
