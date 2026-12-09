@@ -1,0 +1,224 @@
+/* soft sage background */
+body, .navbar {
+  background-color: #eef2ea !important;
+}
+
+/* navbar: page links left, name centered, icons right */
+.navbar-brand-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.navbar-title {
+  font-weight: 700;
+}
+
+/* hide the default page title */
+#title-block-header {
+  display: none;
+}
+
+/* jump links land below the navbar */
+html {
+  scroll-behavior: smooth;
+}
+h2[id], section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* hero: photo left, text right */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1100px;
+  margin: 3rem auto 4rem;
+  padding: 0 1.5rem;
+}
+.hero-photo {
+  flex: 1;
+}
+.hero-photo img {
+  width: 100%;
+  border-radius: 28px;
+  display: block;
+}
+.hero-photo figure, .hero-photo p {
+  margin: 0;
+}
+.hero-text {
+  flex: 1;
+  text-align: center;
+}
+.hero-title {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.hero-subtitle {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #5b6b5d;
+  margin-bottom: 1.5rem;
+}
+
+/* stacked pill buttons with brand colors */
+.hero-buttons p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.5rem;
+}
+.hero-btn {
+  display: block;
+  width: 220px;
+  padding: 0.5rem 0;
+  color: #fff !important;
+  border-radius: 10px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: transform 0.15s, filter 0.15s;
+}
+.hero-btn i {
+  margin-right: 0.4rem;
+}
+.hero-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+.btn-linkedin { background: #0a66c2; }
+.btn-github   { background: #24292f; }
+.btn-resume   { background: #2774ae; }
+
+/* sections under the hero */
+.home-section {
+  max-width: 900px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+}
+.home-section h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #8a9a8c;
+  margin-top: 3.5rem;
+}
+.home-section h3 {
+  margin-top: 2.2rem;
+  font-weight: 700;
+}
+
+/* github badge under each project */
+.gh-btn {
+  display: inline-block;
+  background: #24292f;
+  color: #fff !important;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.gh-btn:hover {
+  background: #0a66c2;
+}
+
+/* two project images side by side */
+.project-imgs p {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+.project-imgs img {
+  width: 50%;
+  min-width: 0;
+}
+
+/* education: logo left, text right */
+.edu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.edu > p {
+  margin: 0;
+  flex-shrink: 0;
+}
+.edu-logo {
+  width: 170px;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+.edu-logo:hover {
+  transform: scale(1.08);
+}
+.edu-text p {
+  margin-bottom: 0.4rem;
+}
+
+/* experience: three even columns, no boxes */
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+.exp-card {
+  text-align: center;
+}
+.exp-card p {
+  margin-bottom: 0.2rem;
+}
+.exp-card ul {
+  text-align: left;
+  margin-top: 1rem;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+}
+.exp-logo {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  transition: transform 0.2s;
+}
+.exp-logo:hover {
+  transform: scale(1.12);
+}
+.logo-zuru {
+  width: 180px;
+}
+
+/* phones: stack everything */
+@media (max-width: 900px) {
+  .navbar-brand-container {
+    position: static;
+    transform: none;
+  }
+  .hero {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .hero-photo {
+    max-width: 360px;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+  .project-imgs p {
+    flex-direction: column;
+  }
+  .project-imgs img {
+    width: 100%;
+  }
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+}

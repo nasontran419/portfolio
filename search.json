@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nason Tran",
+    "section": "",
+    "text": "Nason Tran\nData Analyst\n4th-year Statistics and Data Science student at UCLA with minors in Digital Humanities and Environmental Systems & Society. Currently working in product analytics and strategy, with past experience building forecasting models, RAG retrieval systems, and dashboards as a data science and ML intern. Outside of work, I lead data science projects for UCLA’s National Student Data Corps and write data-driven articles for Data Resolutions.\n\n LinkedIn  GitHub  Resume"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Nason Tran",
+    "section": "Projects",
+    "text": "Projects\n\nClash Royale Meta Analysis\nPython, pandas, scikit-learn (K-means), Seaborn\nAnalyzed win rate, usage, and elixir cost across every Clash Royale card to map the current meta. Used correlation analysis and K-means clustering to separate strong cards from habitually played ones, and flagged underused cards with high win rates (Cannon Cart led at 61.2%).\n View on GitHub\n\n \n\n\n\nNoah Kahan Lyric NLP\nPython, BeautifulSoup, NLTK, scikit-learn (TF-IDF, LDA), VADER\nWeb-scraped lyrics for 10 Noah Kahan songs from Genius and used TF-IDF, LDA topic modeling, and VADER sentiment analysis to study how he writes about home and identity. Songs averaged a slightly negative sentiment (-0.12), with “mess,” “back,” and “home” as the most important words. Also built a small emotion-based song recommender.\n View on GitHub\n\n \n\n\n\nNetflix Content Trends\nPython, pandas, Matplotlib, Seaborn\nCleaned and explored Netflix’s movie and TV catalog to track how content has shifted over time. Found movie additions peaked in 2019 (902 titles) and international content has been Netflix’s top TV genre since 2012.\n View on GitHub\n\n \n\n\n\nNBA Game Prediction\nPython, pandas, scikit-learn (Ridge classification)\nPredicted NBA game outcomes from past box scores using rolling team stats, feature selection, and a Ridge classifier, reaching 63% accuracy on future games.\n View on GitHub"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Nason Tran",
+    "section": "Education",
+    "text": "Education\n\n\n\nUniversity of California, Los Angeles | Expected June 2027\nB.S. Statistics & Data Science · Minors in Digital Humanities and Environmental Systems & Society\nCoursework: Data Mining, Machine Learning, Regression, Statistics with R, Data Science with Python"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Nason Tran",
+    "section": "Experience",
+    "text": "Experience\n\n\n\nZURU\nData Analyst\nSept. 2026 – Present\n\nMonitored weekly product KPIs to steer inventory and launch decisions\nHelped build the launch forecast and rollout plan for a new e-commerce channel\n\n\n\n\nNeuralX\nData Science Intern\nMay 2026 – Present\n\nAutomated feed scheduling with a Python optimization model, reducing planning time 34%\nBuilt a Streamlit feed-planning dashboard that helps farm staff run daily feedings\n\n\n\n\nDough.ai\nMachine Learning Intern\nJan. 2024 – Mar. 2025\n\nRaised AI chart accuracy from 40% to 90% with a Pinecone retrieval system\nSped up chart generation 68% with an OpenAI RAG pipeline"
+  }
+]
