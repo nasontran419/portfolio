@@ -1,0 +1,140 @@
+---
+title: "Nason Tran"
+page-layout: full
+---
+
+::: {.hero}
+
+::: {.hero-photo}
+![](images/headshot.jpg){fig-alt="Photo of Nason Tran"}
+:::
+
+::: {.hero-text}
+[Nason Tran]{.hero-title}
+
+[Data Analyst]{.hero-subtitle}
+
+4th-year Statistics and Data Science student at UCLA with minors in Digital Humanities and Environmental Systems & Society.
+Currently working in product analytics and strategy, with past experience building forecasting models, RAG retrieval systems, and dashboards as a data science and ML intern.
+Outside of work, I lead data science projects for UCLA's National Student Data Corps and write data-driven articles for Data Resolutions.
+
+::: {.hero-buttons}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/nasontran){.hero-btn .btn-linkedin}
+[<i class="bi bi-github"></i> GitHub](https://github.com/nasontran419){.hero-btn .btn-github}
+[<i class="bi bi-file-earmark-text"></i> Resume](resume.pdf){.hero-btn .btn-resume}
+:::
+:::
+
+:::
+
+::: {.home-section}
+
+## Projects {#projects}
+
+### Clash Royale Meta Analysis
+
+*Python, pandas, scikit-learn (K-means), Seaborn*
+
+Analyzed win rate, usage, and elixir cost across every Clash Royale card to map the current meta. Used correlation analysis and K-means clustering to separate strong cards from habitually played ones, and flagged underused cards with high win rates (Cannon Cart led at 61.2%).
+
+[<i class="bi bi-github"></i> View on GitHub](https://github.com/nasontran419/Clash-Royale-Meta){.gh-btn}
+
+::: {.project-imgs}
+![](images/clash-heatmap.png){fig-alt="Correlation heatmap of Clash Royale card stats"}
+![](images/clash-elixir.png){fig-alt="Elixir cost vs win rate for the 10 most used cards"}
+:::
+
+### Noah Kahan Lyric NLP
+
+*Python, BeautifulSoup, NLTK, scikit-learn (TF-IDF, LDA), VADER*
+
+Web-scraped lyrics for 10 Noah Kahan songs from Genius and used TF-IDF, LDA topic modeling, and VADER sentiment analysis to study how he writes about home and identity. Songs averaged a slightly negative sentiment (-0.12), with "mess," "back," and "home" as the most important words. Also built a small emotion-based song recommender.
+
+[<i class="bi bi-github"></i> View on GitHub](https://github.com/nasontran419/Noah-Kahan-NLP){.gh-btn}
+
+::: {.project-imgs}
+![](images/noah-wordcloud.png){fig-alt="Word cloud of Noah Kahan lyrics"}
+![](images/noah-tfidf.png){fig-alt="Top TF-IDF words across songs"}
+:::
+
+### Netflix Content Trends
+
+*Python, pandas, Matplotlib, Seaborn*
+
+Cleaned and explored Netflix's movie and TV catalog to track how content has shifted over time. Found movie additions peaked in 2019 (902 titles) and international content has been Netflix's top TV genre since 2012.
+
+[<i class="bi bi-github"></i> View on GitHub](https://github.com/nasontran419/Netflix-Movies){.gh-btn}
+
+::: {.project-imgs}
+![](images/netflix-genres.png){fig-alt="Top 10 movie genres added to Netflix over time"}
+![](images/netflix-added.png){fig-alt="Number of movies added to Netflix by year"}
+:::
+
+### NBA Game Prediction
+
+*Python, pandas, scikit-learn (Ridge classification)*
+
+Predicted NBA game outcomes from past box scores using rolling team stats, feature selection, and a Ridge classifier, reaching 63% accuracy on future games.
+
+[<i class="bi bi-github"></i> View on GitHub](https://github.com/nasontran419/NBAgamespredict){.gh-btn}
+
+## Education {#education}
+
+::: {.edu}
+[![](images/ucla.png){.edu-logo fig-alt="UCLA logo"}](https://www.ucla.edu)
+
+::: {.edu-text}
+**University of California, Los Angeles** | Expected June 2027
+
+**B.S. Statistics & Data Science** · Minors in Digital Humanities and Environmental Systems & Society
+
+**Coursework:** Data Mining, Machine Learning, Regression, Statistics with R, Data Science with Python
+:::
+:::
+
+## Experience {#experience}
+
+:::: {.exp-grid}
+
+::: {.exp-card}
+[![](images/zuru.png){.exp-logo .logo-zuru fig-alt="ZURU logo"}](https://zurutoys.com/en-US)
+
+**ZURU**
+
+Data Analyst
+
+Sept. 2026 – Present
+
+- Monitored weekly product KPIs to steer inventory and launch decisions
+- Helped build the launch forecast and rollout plan for a new e-commerce channel
+:::
+
+::: {.exp-card}
+[![](images/neuralx.png){.exp-logo fig-alt="NeuralX logo"}](https://www.neuralx.ai/)
+
+**NeuralX**
+
+Data Science Intern
+
+May 2026 – Present
+
+- Automated feed scheduling with a Python optimization model, reducing planning time 34%
+- Built a Streamlit feed-planning dashboard that helps farm staff run daily feedings
+:::
+
+::: {.exp-card}
+[![](images/dough.png){.exp-logo fig-alt="Dough.ai logo"}](https://app.makedough.ai/sign-in)
+
+**Dough.ai**
+
+Machine Learning Intern
+
+Jan. 2024 – Mar. 2025
+
+- Raised AI chart accuracy from 40% to 90% with a Pinecone retrieval system
+- Sped up chart generation 68% with an OpenAI RAG pipeline
+:::
+
+::::
+
+:::
